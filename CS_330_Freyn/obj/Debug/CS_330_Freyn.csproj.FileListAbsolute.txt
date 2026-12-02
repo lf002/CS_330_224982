@@ -1,0 +1,10 @@
+C:\Users\Seniors\source\repos\CS_330_Freyn\CS_330_Freyn\bin\Debug\CS_330_Freyn.exe.config
+C:\Users\Seniors\source\repos\CS_330_Freyn\CS_330_Freyn\bin\Debug\CS_330_Freyn.exe
+C:\Users\Seniors\source\repos\CS_330_Freyn\CS_330_Freyn\bin\Debug\CS_330_Freyn.pdb
+C:\Users\Seniors\source\repos\CS_330_Freyn\CS_330_Freyn\obj\Debug\CS_330_Freyn.csproj.AssemblyReference.cache
+C:\Users\Seniors\source\repos\CS_330_Freyn\CS_330_Freyn\obj\Debug\CS_330_Freyn.Form1.resources
+C:\Users\Seniors\source\repos\CS_330_Freyn\CS_330_Freyn\obj\Debug\CS_330_Freyn.Properties.Resources.resources
+C:\Users\Seniors\source\repos\CS_330_Freyn\CS_330_Freyn\obj\Debug\CS_330_Freyn.csproj.GenerateResource.cache
+C:\Users\Seniors\source\repos\CS_330_Freyn\CS_330_Freyn\obj\Debug\CS_330_Freyn.csproj.CoreCompileInputs.cache
+C:\Users\Seniors\source\repos\CS_330_Freyn\CS_330_Freyn\obj\Debug\CS_330_Freyn.exe
+C:\Users\Seniors\source\repos\CS_330_Freyn\CS_330_Freyn\obj\Debug\CS_330_Freyn.pdb
